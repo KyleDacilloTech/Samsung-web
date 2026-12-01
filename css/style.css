@@ -335,3 +335,7 @@ body:has(.cbar:not([hidden])) .top{bottom:96px}
 .sug a{display:flex;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:12px;font-weight:600}
 .sug a:hover,.sug a:focus-visible{background:var(--soft)}
 .sug span{color:var(--mut);font-weight:500}
+
+/* Visually hidden text that screen readers still read (used for the page's main heading) */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ 
